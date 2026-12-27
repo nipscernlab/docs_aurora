@@ -2,7 +2,7 @@
 orphan: true
 ---
 
-# SAPHO & AURORA 6.11.0
+# SAPHO & AURORA {{ versao }}
 
 ```{raw} latex
 \part{Primeiros passos}
