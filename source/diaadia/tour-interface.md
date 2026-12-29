@@ -92,7 +92,7 @@ Arquivos
 : Os fontes do projeto agrupados por processador, mais os importados. É a visão de trabalho: aqui se define o Top Level e o Testbench Top pelo menu de contexto.
 
 Pastas
-: O disco como ele é, com criar, renomear, mover, copiar e excluir, arrastar e soltar, e {kbd}`Ctrl+Z` para desfazer. A seleção é múltipla: {kbd}`Ctrl` soma e tira, {kbd}`Shift` pega o intervalo, {kbd}`Ctrl+A` marca o que está visível. Renomear ou mover um arquivo referenciado pelo projeto atualiza o {file}`.spf` no mesmo gesto, e renomear um arquivo aberto devolve o cursor e a rolagem ao mesmo ponto.
+: O disco como ele é, com criar, renomear, mover, copiar e excluir, arrastar e soltar, e {kbd}`Ctrl+Z` para desfazer. A seleção é múltipla: {kbd}`Ctrl` soma e tira, {kbd}`Shift` pega o intervalo, {kbd}`Ctrl+A` marca o que está visível. Renomear ou mover um arquivo referenciado pelo projeto atualiza o {file}`.spf` no mesmo gesto, e renomear um arquivo aberto devolve o cursor e a rolagem ao mesmo ponto. Se o novo nome já existe naquele local, a AURORA pergunta antes de substituir, e o arquivo substituído, se for de texto e tiver até 1,5 MB, fica guardado no {guilabel}`Histórico do arquivo`, o botão vizinho ao do histórico de compilações.
 
 Hierarquia
 : A árvore de instâncias do design, disponível depois de uma sintetização Verilog. Clicar em um módulo abre o fonte na linha da definição.
@@ -118,6 +118,16 @@ O uso mais proveitoso da divisão: o {file}`.cmm` de um lado e o {file}`.v` que 
 ```
 
 Três botões flutuam no painel em foco: dividir o editor (até três painéis), pré-visualizar Markdown e HTML, e formatar o arquivo ({kbd}`Shift+Alt+F`). Para Verilog, dois analisadores trabalham enquanto você digita: um sintático, que também formata, e um semântico, que elabora o projeto inteiro e aponta sinais não declarados e incompatibilidades de porta.
+
+(arquivo-modificado-fora)=
+
+Quando um arquivo aberto muda fora do editor, por um `git pull` ou por outro programa, a aba recebe o conteúdo novo sozinha. Se você tiver alterações não salvas nele, aparece o diálogo {guilabel}`Arquivo Modificado Externamente`:
+
+- {guilabel}`Manter Versão do Editor` e {guilabel}`Salvar e Recarregar` gravam o seu texto por cima do que está no disco.
+- {guilabel}`Usar Versão do Disco` troca o seu texto pelo que está no disco.
+- {kbd}`Esc` fecha sem escolher: nada é gravado, e as suas alterações continuam na aba, sem salvar. Um aviso lembra que salvar ou compilar substitui a versão do disco.
+
+Clicar fora do diálogo não o fecha.
 
 Selecionar um trecho de código faz aparecer uma estrela: é o acesso rápido à Aurora Intelligence sobre aquela seleção (explicar, corrigir, melhorar, comentar).
 

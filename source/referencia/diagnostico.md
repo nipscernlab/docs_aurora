@@ -23,6 +23,9 @@ O nome foi recusado
 Aviso de arquivos ausentes na árvore
 : O {file}`.spf` lista arquivos que sumiram do disco (movidos ou apagados por fora). O botão do aviso remove as referências, com confirmação.
 
+{guilabel}`Arquivo Modificado Externamente`
+: O arquivo mudou no disco enquanto você tinha alterações não salvas nele. O que cada botão grava está em {ref}`O editor <arquivo-modificado-fora>`.
+
 ## Compilação C±
 
 Cada mensagem do compilador, com a causa e a correção, está no manual do YANC: [as mensagens mais comuns, explicadas](https://www.nipscern.com/library/yanc/messages.html) e [a lista completa](https://www.nipscern.com/library/yanc/reference/messages.html). Aqui ficam os casos em que a AURORA entra no meio.

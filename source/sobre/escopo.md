@@ -11,13 +11,13 @@ Esta documentação descreve a aplicação desktop AURORA no estado observado no
 | Item | Valor congelado |
 |---|---|
 | Produto | AURORA IDE / SAPHO |
-| Versão do pacote | 7.1.1 |
-| Commit | `1703e7a83f540551c1d317557a4653d1d0dae4af` |
+| Versão do pacote | 7.1.2 |
+| Commit | `65233e0c6e114a3be43c4a57201b40ff3b05b1b9` |
 | Branch | `main` |
 | Plataforma primária | Windows 10/11 |
 | Runtime | Electron 45.8 |
 | Editor | Monaco Editor 0.52.2, fixado exatamente |
-| Data da análise | 26 de dezembro de 2026, só sobre o que mudou desde a 7.1.0 (análise anterior registrada aqui: 6.11.0, em 30 de agosto de 2026) |
+| Data da análise | 29 de dezembro de 2026, só sobre o que mudou desde a 7.1.1 (as mudanças da 7.1.1 foram conferidas em 26 de dezembro de 2026; a análise completa mais recente registrada aqui é a da 6.11.0, em 30 de agosto de 2026) |
 
 ## Fontes e precedência
 
