@@ -14,6 +14,8 @@ O ciclo é sempre o mesmo: você descreve o objetivo, o modelo pede uma ferramen
 
 Nada disso acontece pelas suas costas. Toda ferramenta que modifica o projeto ou executa algo aparece antes como um cartão de confirmação, com {guilabel}`Permitir` ou {guilabel}`Negar`, e as de leitura podem ser liberadas de vez nas configurações. O modelo nunca alcança nada fora do projeto aberto: os caminhos são validados no processo principal da AURORA antes de qualquer operação de disco.
 
+Quando ela renomeia ou move um arquivo, vale o mesmo que na visão {guilabel}`Pastas` da árvore: o {file}`.spf` e a aba aberta acompanham, e a AURORA pergunta a você antes de salvar alterações pendentes ou de substituir um arquivo que já existe. Se você cancelar, nada muda e ela fica sabendo. Responda em até dois minutos: depois disso, ela recebe a ação como falha, embora a sua resposta ainda valha.
+
 ```{figure} ../_static/assets/screenshots/aurora-ia-painel.png
 :alt: Painel da Aurora Intelligence com uma conversa sobre o projeto.
 :width: 80%
