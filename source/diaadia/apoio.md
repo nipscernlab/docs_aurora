@@ -82,8 +82,10 @@ Cada componente é um cartão com a marca, um selo de estado, o tamanho e a aç�
 | **Verible** | diagnósticos, formatação e navegação em Verilog, dentro do editor | 2 MB |
 | **slang** | análise semântica de SystemVerilog | 3 MB |
 | **clang-format** | formatação de C, C++ e C± com {kbd}`Shift+Alt+F` | 2 MB |
-| **Claude Code** | o agente da Anthropic, usado pela Aurora Intelligence no modo Claude Code | 90 MB |
-| **Codex** | o agente da OpenAI, usado pela Aurora Intelligence no modo Codex | 132 MB |
+| **Claude Code** | o agente da Anthropic, usado pela Aurora Intelligence no modo Claude Code | 169 MB |
+| **Codex** | o agente da OpenAI, usado pela Aurora Intelligence no modo Codex | 173 MB |
+
+Cada versão da AURORA usa uma versão certa do Claude Code e do Codex. Por isso, depois de atualizar a AURORA, eles podem precisar de um novo download: pelo botão {guilabel}`Atualizar` ou automático, na primeira conversa. Os cartões dos dois ainda mostram 90 e 132 MB, tamanhos de versões antigas; os da tabela são os da AURORA 7.1.3.
 
 Como o painel se comporta:
 

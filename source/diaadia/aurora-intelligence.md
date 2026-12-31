@@ -70,6 +70,12 @@ Pedidos que funcionam bem: "explique o que este {file}`.cmm` faz e onde está o 
 :align: center
 ```
 
+### Parar ou continuar durante a resposta
+
+Enquanto a assistente responde, aparece o botão {guilabel}`Parar geração`. Ele encerra a resposta e tira da fila as mensagens que esperavam. O que já estava escrito fica na conversa. Uma ação que a AURORA já começou, como uma compilação, pode continuar: confira o terminal.
+
+Você também pode escrever antes de a resposta terminar e enviar com {kbd}`Enter`. A mensagem espera acima do campo de texto e segue quando a resposta atual acabar. Se a ficha dela tiver o botão {guilabel}`Enviar agora (interrompe a resposta atual)`, ele interrompe a resposta e envia a mensagem na hora.
+
 ## Permissões e limites
 
 O seletor de permissões do painel controla a autonomia. O padrão, {guilabel}`Perguntar antes de alterar`, deixa as leituras livres e pede confirmação para qualquer escrita, com o cartão {guilabel}`Permitir` ou {guilabel}`Negar` mostrando exatamente o que será feito.
