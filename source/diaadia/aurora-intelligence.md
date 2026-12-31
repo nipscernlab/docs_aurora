@@ -74,7 +74,7 @@ Pedidos que funcionam bem: "explique o que este {file}`.cmm` faz e onde está o 
 
 Enquanto a assistente responde, aparece o botão {guilabel}`Parar geração`. Ele encerra a resposta e tira da fila as mensagens que esperavam. O que já estava escrito fica na conversa. Uma ação que a AURORA já começou, como uma compilação, pode continuar: confira o terminal.
 
-Você também pode escrever antes de a resposta terminar. A mensagem espera acima do campo de texto e segue quando a resposta atual acabar. Se a ficha dela tiver o botão {guilabel}`Enviar agora (interrompe a resposta atual)`, ele interrompe a resposta e envia a mensagem na hora.
+Você também pode escrever antes de a resposta terminar e enviar com {kbd}`Enter`. A mensagem espera acima do campo de texto e segue quando a resposta atual acabar. Se a ficha dela tiver o botão {guilabel}`Enviar agora (interrompe a resposta atual)`, ele interrompe a resposta e envia a mensagem na hora.
 
 ## Permissões e limites
 
