@@ -77,15 +77,19 @@ Cada componente é um cartão com a marca, um selo de estado, o tamanho e a aç�
 |---|---|---|
 | **MSYS Toolchain** | a cadeia de compilação: Icarus Verilog, Verilator, Yosys e o Python embarcado | 272 MB |
 | **YANC** | os compiladores do SAPHO; vem no instalador e não pode ser removido | — |
-| **GTKWave** | o visualizador de ondas clássico, em janela própria | 30 MB |
-| **Surfer** | o visualizador de ondas embutido, dentro da AURORA | 16 MB |
+| **GTKWave** | o visualizador de ondas clássico, em janela própria; o Surfer também usa arquivos dele | 36 MB |
+| **Surfer** | o visualizador de ondas embutido, dentro da AURORA; traz o GTKWave junto quando ele falta | 21 MB |
 | **Verible** | diagnósticos, formatação e navegação em Verilog, dentro do editor | 2 MB |
 | **slang** | análise semântica de SystemVerilog | 3 MB |
 | **clang-format** | formatação de C, C++ e C± com {kbd}`Shift+Alt+F` | 2 MB |
 | **Claude Code** | o agente da Anthropic, usado pela Aurora Intelligence no modo Claude Code | 169 MB |
 | **Codex** | o agente da OpenAI, usado pela Aurora Intelligence no modo Codex | 173 MB |
 
-Cada versão da AURORA usa uma versão certa do Claude Code e do Codex. Por isso, depois de atualizar a AURORA, eles podem precisar de um novo download: pelo botão {guilabel}`Atualizar` ou automático, na primeira conversa. Os cartões dos dois ainda mostram 90 e 132 MB, tamanhos de versões antigas; os da tabela são os da AURORA 7.1.3.
+Cada versão da AURORA usa uma versão certa do Claude Code e do Codex. Por isso, depois de atualizar a AURORA, eles podem precisar de um novo download: pelo botão {guilabel}`Atualizar` ou automático, na primeira conversa.
+
+O Surfer precisa de um conversor que vem no pacote do GTKWave. Por isso, baixar o Surfer numa máquina sem o GTKWave baixa os dois, o GTKWave primeiro. Quem já tinha só o Surfer, de uma versão anterior, e vê a onda abrir sem sinais resolve com o botão {guilabel}`Verificar e consertar`, que baixa o GTKWave. O mesmo vale para quem removeu o GTKWave e continua com o Surfer.
+
+Os cartões do GTKWave e do Surfer mostram 30 e 16 MB; os tamanhos da tabela são os dos arquivos que a AURORA 7.1.4 baixa.
 
 Como o painel se comporta:
 
