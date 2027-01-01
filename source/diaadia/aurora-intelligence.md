@@ -49,7 +49,7 @@ O botão de capelo no cabeçalho do painel inicia um tutorial guiado da API da A
 Funciona no modelo BYOK: você traz a chave ou a assinatura. Em {guilabel}`Configurações`, aba {guilabel}`Assistente IA`, três caminhos:
 
 - **Chave de API**: OpenAI, Anthropic, Google, DeepSeek ou Groq. Cole a chave no cartão do provedor, teste, salve. As chaves ficam cifradas no cofre do sistema.
-- **Assinatura**: Claude Code ou Codex, com login pela conta, sem chave.
+- **Assinatura**: Claude Code ou Codex, com login pela conta, sem chave. O login do Claude Code pode vencer: a conversa então avisa `Your Claude login has expired or was revoked` e mostra o comando a rodar no terminal, já com o caminho completo. Entre de novo pelo navegador, abra o menu de modelos e clique no botão {guilabel}`Re-check connection`.
 - **Local**: Ollama, rodando um modelo na própria máquina, sem nada sair do computador.
 
 No cartão da Anthropic, o modelo padrão é o Claude Sonnet 5, e a lista traz também o Opus 5, o Fable 5 e o Haiku 4.5, cada um com o preço por milhão de tokens ao lado. O campo {guilabel}`Esforço e raciocínio` controla quanto o modelo pensa antes de responder, de {guilabel}`Low` a {guilabel}`Max`, com {guilabel}`Auto` deixando a escolha com ele. O cache de prompt é aplicado sozinho, o que barateia as conversas longas sobre o mesmo projeto.
